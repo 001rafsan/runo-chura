@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Chura say and look like
 const BIG = { C: 'CLIMB', P: 'PEG', L: 'LEAP', S: 'SLIP', T: 'TOP' }, SUB = { C: 'ওঠো', P: 'খুঁটি', L: 'লাফ', S: 'পিছলানো', T: 'চূড়া' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'chura', motif: 'snow', start: 'চূড়ায় ওঠো', line: 'দড়ি শক্ত করে ধরো, চূড়া অনেক ওপরে', vars: { hot: '#59d0ff', ink: '#03202e', r: '6px', skew: '-6deg', track: '-.06em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#dff4ff', glow: [0.3, 0.7, 1], core: [0.85, 0.97, 1] },
   key: 'chura', tag: 'CHURA', top: 'CLIMB · PEG · SUMMIT', piece: 'ঘর',
   showcase: [['g', 'C'], ['b', 'P'], ['r', 'L'], ['o', 'S'], ['y', 'T'], ['g', 'P'], ['p', 'C'], ['r', 'S'], ['b', 'L'], ['x', 'back']],
   toss: [['g', 'C'], ['b', 'P'], ['r', 'L'], ['o', 'S'], ['y', 'T'], ['p', 'C'], ['g', 'L'], ['b', 'T']],
